@@ -12,8 +12,8 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@noble/curves": "^2.4.0",
-    "@noble/hashes": "^2.4.0",
+    "@noble/curves": "^2.5.0",
+    "@noble/hashes": "^2.5.0",
     "@sigilo/anonimato": "1.2.1",
     "@sigilo/contracts": "1.2.1",
     "@sigilo/core": "1.2.1",
